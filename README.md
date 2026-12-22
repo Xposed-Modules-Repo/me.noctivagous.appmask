@@ -2,6 +2,8 @@
 
 Apps see only what you allow. Per-app privacy for rooted Android.
 
+[Website](https://appmask.noctivagous.me) · [Install](https://appmask.noctivagous.me/start/install/) · [Features](https://appmask.noctivagous.me/features/) · [FAQ](https://appmask.noctivagous.me/guides/faq/) · [Source](https://github.com/Yadav-Aayansh/AppMask)
+
 <p>
   <img src="https://raw.githubusercontent.com/Yadav-Aayansh/Assets/main/AppMask/AppMask1.png" width="240" alt="Home: AppMask is active, with a week of stats">
   <img src="https://raw.githubusercontent.com/Yadav-Aayansh/Assets/main/AppMask/AppMask3.png" width="240" alt="Telegram sees 3 selected contacts and an approximate location">
@@ -24,6 +26,8 @@ For data rules the app's real permission stays revoked. If the hooks ever stop w
 ## Requirements
 
 Android 10 or newer, root (APatch, KernelSU or Magisk), Zygisk, and LSPosed or Vector. Scope: the apps you set rules for. AppMask can add them itself through the Vector CLI.
+
+Setup, step by step: [install guide](https://appmask.noctivagous.me/start/install/). If something doesn't work: [troubleshooting](https://appmask.noctivagous.me/guides/troubleshooting/).
 
 ## Source
 
